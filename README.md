@@ -2,7 +2,7 @@
 
 This repository contains two Jupyter notebooks for the preprocessing and downstream analysis of single-cell RNA-sequencing (scRNA-seq) data from medulloblastoma samples.
 
-The dataset includes the four consensus molecular subgroups: **WNT, SHH, Group 3, and Group 4**. The data are from Riemondy et al. (2022).
+The dataset includes the four consensus molecular subgroups: **WNT, SHH, Group 3, and Group 4**. The data are from Riemondy et al. (2021).
 
 ## Repository structure
 
